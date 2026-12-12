@@ -206,6 +206,12 @@ a{color:inherit;text-decoration-color:var(--akzent);text-underline-offset:.2em;t
 .js.foto .rv,.js.foto .rv-img,.js.foto .rise,.js.foto .rise-img{opacity:1;transform:none;transition:none}
 .js.foto .in-up{opacity:1;transform:none;animation:none}
 
+/* ---- Hinweis-Balken „Website in Bearbeitung" (ruhig, Creme auf Navy-Nav). Ausblenden: Zeile darunter einkommentieren ---- */
+.hinweis-balken{background:var(--cream-2);color:var(--navy);border-bottom:1px solid var(--line);padding:8px 20px;text-align:center;font-size:.875rem;line-height:1.4}
+.hinweis-balken p{margin:0}
+.hinweis-balken a{color:var(--orange-deep);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+/* .hinweis-balken{display:none} */
+
 /* ---- 7 · Masthead: Menü | NAME | Menü — Navy von Anfang an (Franz 28.10.), Call-Knopf Orange ---- */
 .nav{
   position:sticky;top:0;z-index:100;

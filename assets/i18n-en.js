@@ -10,6 +10,7 @@
    ========================================================================== */
 window.FH_EN = {
   "skip": "Skip to content",
+  "hinweis": "This website is still a work in progress. Feel free to message me on <a href=\"https://wa.me/4917692611552?text=Hey%20Franz%2C%20ich%20interessiere%20mich%20f%C3%BCr%20deinen%20UnVersch%C3%A4mt-Monat%20und%20w%C3%BCrde%20gern%20mehr%20erfahren.\" target=\"_blank\" rel=\"noopener noreferrer\">WhatsApp</a>.",
   "alt.hero": "Franz Heinrich smiling, sitting against a sunlit wall",
   "alt.offer": "Franz resting his hand on the belly of a client lying with eyes closed",
   "alt.begleitung": "Franz sitting opposite a woman, listening with a smile",
